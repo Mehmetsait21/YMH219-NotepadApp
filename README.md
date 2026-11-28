@@ -50,4 +50,4 @@ Notlar şu dosyada saklanır:
 
 ## Geliştiren
 - Ad Soyad: Mehmet Sait TAYŞİ
-- Öğrenci No: 250541074
+- Öğrenci No: 250541074 
